@@ -6,7 +6,6 @@ he objective was to design and implement a visually engaging landing page with a
 # Live Demo
 
 🔗 Live Website: https://trionn-ui-nidhibhagat.netlify.app/
-🔗 GitHub Repository: https://github.com/kalwar-5nidhi/Trionn-Nidhi Bhagat
 
 # Features
 
